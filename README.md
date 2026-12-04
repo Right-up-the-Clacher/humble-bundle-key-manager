@@ -15,6 +15,7 @@ An all-in-one Windows tool built for **Humble Bundle's redesigned library (Nov 2
 
 ---
 Paypal Donate
+
 [![Donate](https://img.shields.io/badge/Donate-PayPal.Me-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://www.paypal.com/paypalme/adamclacher)
 ---
 
