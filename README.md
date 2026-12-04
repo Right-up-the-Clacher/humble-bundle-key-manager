@@ -14,6 +14,8 @@ An all-in-one Windows tool built for **Humble Bundle's redesigned library (Nov 2
 * **Open-Excel Safety Guard & Toast Notifications:** Detects if `humble_keys.xlsx` is open in Excel, shows a popup with a **Close File & Continue** button and a 5-minute countdown (exiting cleanly and logging to `humble_keys_run.log` if left unattended), and sends native Windows 10/11 Toast notifications.
 
 ---
+[![paypal](https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=adamclacher)
+---
 
 ## What You Need Before Starting
 
